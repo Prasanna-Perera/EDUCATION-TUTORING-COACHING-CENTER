@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BrightPath Learning Center — Home</title>
+  <style>
+    :root{font-family:system-ui,Segoe UI,Roboto,Arial;--brand:#1464A0;--muted:#6b7280}
+    body{margin:0;color:#111;background:#f7fafc}
+    header{background:linear-gradient(90deg,var(--brand),#2a9dd8);color:white;padding:28px 20px}
+    .container{max-width:980px;margin:22px auto;padding:0 18px}
+    h1{margin:0 0 6px;font-size:28px}
+    p.lead{margin:0;color:rgba(255,255,255,0.95);opacity:0.95}
+    .card{background:white;border-radius:8px;padding:18px;margin-bottom:16px;box-shadow:0 1px 4px rgba(16,24,40,0.06)}
+    table{width:100%;border-collapse:collapse;margin-top:10px}
+    th,td{padding:10px;border-bottom:1px solid #eef2f6;text-align:left}
+    th{background:#f1f5f9;font-weight:600;color:#0f172a}
+    .flex{display:flex;gap:14px;flex-wrap:wrap}
+    .format{flex:1;min-width:220px}
+    .price{font-weight:700;color:var(--brand);font-size:18px}
+    .muted{color:var(--muted);font-size:14px}
+    .testimonials blockquote{margin:0 0 12px;padding:12px 14px;border-left:4px solid #e2e8f0;background:#fbfdff}
+    form{display:grid;gap:10px}
+    input,select,textarea{padding:10px;border:1px solid #d1d5db;border-radius:6px;font-size:15px}
+    button{background:var(--brand);color:white;border:0;padding:10px 14px;border-radius:6px;font-weight:600}
+    footer{max-width:980px;margin:12px auto;padding:10px 18px;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>BrightPath Learning Center</h1>
+      <p class="lead">Personalized tutoring & exam prep for ages 10–17 — trusted by parents for proven results.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Subjects & Age / Grade Matrix</h2>
+      <p class="muted">Quickly see which subjects we cover at each grade level.</p>
+      <table aria-label="Subjects and Grade Levels">
+        <thead>
+          <tr><th>Subject</th><th>Ages/Grades</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Mathematics (General & Advanced)</td><td>10–17 (Grade 5–11)</td><td>Foundations, Algebra, Geometry, Pre-calc</td></tr>
+          <tr><td>Physics</td><td>12–17 (Grade 7–11)</td><td>Mechanics, Electricity, Exam-focused modules</td></tr>
+          <tr><td>Chemistry</td><td>12–17 (Grade 7–11)</td><td>General chemistry & lab concept support</td></tr>
+          <tr><td>Biology</td><td>11–17 (Grade 6–11)</td><td>Conceptual & exam revision</td></tr>
+          <tr><td>English (Academic)</td><td>10–17</td><td>Reading, writing and study skills</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Formats & Pricing (clear, separate)</h2>
+      <div class="flex">
+        <div class="format">
+          <h3>One-on-One</h3>
+          <p class="price">From $40 / hr</p>
+          <p class="muted">Personalized lesson plan, progress reports, flexible scheduling.</p>
+        </div>
+        <div class="format">
+          <h3>Small Group (2–4)</h3>
+          <p class="price">From $22 / hr per student</p>
+          <p class="muted">Collaborative learning, fixed weekly slots. Group placement by ability.</p>
+        </div>
+        <div class="format">
+          <h3>Exam-Prep Intensives</h3>
+          <p class="price">From $250 / course</p>
+          <p class="muted">Focused 4–8 week courses before major exams, practice papers and mock exams.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Tutor Qualifications</h2>
+      <p class="muted">We hire tutors with demonstrated success and clear credentials.</p>
+      <ul>
+        <li>Minimum BSc in subject area or current university students in STEM/education.</li>
+        <li>Background-checked and reference-checked.</li>
+        <li>Regular coaching on pedagogy and exam strategies; measurable student progress tracking.</li>
+      </ul>
+    </section>
+
+    <section class="card testimonials">
+      <h2>Parent Testimonials</h2>
+      <blockquote>
+        "My son's grades improved from C to A in 3 months. The tutor was patient and structured." — A. Rahman, parent
+      </blockquote>
+      <blockquote>
+        "Clear communication and regular updates made the difference. Highly recommend." — L. Gomez
+      </blockquote>
+    </section>
+
+    <section class="card">
+      <h2>Ask About Your Child — Guided Inquiry Form</h2>
+      <p class="muted">Leave basic details and a short note; we'll contact you to recommend the best option.</p>
+      <form action="#" method="post" onsubmit="alert('Inquiry submitted — we will contact you.');return false;">
+        <input name="parentName" type="text" placeholder="Parent full name" required>
+        <input name="email" type="email" placeholder="Email" required>
+        <input name="phone" type="tel" placeholder="Phone (optional)">
+        <label class="muted" style="font-size:13px;margin-top:6px">Child's age or grade</label>
+        <input name="grade" type="text" placeholder="e.g. Age 14 / Grade 9" required>
+        <label class="muted" style="font-size:13px">Subjects of interest (brief)</label>
+        <input name="subjects" type="text" placeholder="e.g. Math, Physics">
+        <label class="muted" style="font-size:13px">Preferred format (optional)</label>
+        <select name="format">
+          <option value="unsure">Not sure — please advise</option>
+          <option value="one">One-on-one</option>
+          <option value="group">Small group</option>
+          <option value="exam">Exam-prep intensive</option>
+        </select>
+        <textarea name="notes" rows="3" placeholder="Any specific concerns or goals (optional)"></textarea>
+        <button type="submit">Request a personalized recommendation</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">BrightPath Learning Center — Trusted tutors • (contact details on request)</div>
+  </footer>
+</body>
+</html>
